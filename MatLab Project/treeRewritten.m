@@ -1,3 +1,5 @@
+%Current state: errors not sure if it was every completed
+
 %Version with color, 408 nodes, flipped tree
 %lines that can be adjusted
 
