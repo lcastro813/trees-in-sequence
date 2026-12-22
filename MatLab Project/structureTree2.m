@@ -1,3 +1,6 @@
+%Current state: creates tree with blank lines on white background.
+%Might be some version of structureTree, not sure how or why
+
 rows = 400;
 cols = 1000;
 
