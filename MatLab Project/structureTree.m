@@ -1,3 +1,4 @@
+%Current state: Creates tree with blank lines on white background. Head node at the top, top to bottom tree
 rows = 400;
 cols = 600;
 
